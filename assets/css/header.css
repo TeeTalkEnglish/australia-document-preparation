@@ -1,0 +1,117 @@
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.site-header {
+    position: sticky;
+
+    top: 0;
+    z-index: 1000;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    border-bottom: 1px solid var(--border);
+
+    backdrop-filter: blur(12px);
+}
+
+
+.header-inner {
+    width: min(
+        calc(100% - 40px),
+        var(--max-width)
+    );
+
+    min-height: 70px;
+
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 30px;
+}
+
+
+/* =========================================================
+   BRAND
+   ========================================================= */
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+
+    white-space: nowrap;
+}
+
+
+.brand-name {
+    color: var(--brand);
+
+    font-size: 1.4rem;
+    font-weight: 800;
+
+    letter-spacing: -0.5px;
+}
+
+
+.brand:hover .brand-name {
+    color: var(--brand-dark);
+}
+
+
+/* =========================================================
+   NAVIGATION
+   ========================================================= */
+
+.main-nav {
+    display: flex;
+    align-items: center;
+
+    gap: 28px;
+}
+
+
+.main-nav a {
+    position: relative;
+
+    color: var(--text-light);
+
+    font-size: 0.95rem;
+    font-weight: 600;
+
+    padding: 24px 0;
+
+    transition:
+        color 0.2s ease;
+}
+
+
+.main-nav a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: 17px;
+
+    width: 0;
+    height: 2px;
+
+    background: var(--brand);
+
+    transition:
+        width 0.2s ease;
+}
+
+
+.main-nav a:hover {
+    color: var(--brand-dark);
+}
+
+
+.main-nav a:hover::after {
+    width: 100%;
+}

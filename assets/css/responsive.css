@@ -1,0 +1,192 @@
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .header-inner {
+        min-height: 64px;
+    }
+
+
+    .main-nav {
+        gap: 18px;
+    }
+
+
+    .main-nav a {
+        font-size: 0.9rem;
+    }
+
+
+    .skills-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+
+    .practice-box {
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    section {
+        padding: 60px 20px;
+    }
+
+
+    /* Header */
+
+    .header-inner {
+        width: calc(100% - 30px);
+    }
+
+
+    .main-nav {
+        display: none;
+    }
+
+
+    /* Hero */
+
+    .hero {
+        padding: 75px 20px;
+    }
+
+
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+
+
+    .hero-actions {
+        flex-direction: column;
+
+        width: 100%;
+    }
+
+
+    .hero-actions .btn {
+        width: 100%;
+    }
+
+
+    /* Lessons */
+
+    .lesson-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* Skills */
+
+    .skills-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+    }
+
+
+    .skill-card {
+        padding: 20px;
+    }
+
+
+    /* Practice */
+
+    .practice-box {
+        padding: 28px 22px;
+
+        border-radius: var(--radius-lg);
+    }
+
+
+    .practice-box h2 {
+        font-size: 1.6rem;
+    }
+
+
+    /* Lesson pages */
+
+    .lesson-hero {
+        padding: 55px 20px;
+    }
+
+
+    .lesson-content-wrapper {
+        padding: 50px 0;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+    .brand-name {
+        font-size: 1.2rem;
+    }
+
+
+    .hero {
+        padding: 60px 16px;
+    }
+
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+
+    .hero-description {
+        font-size: 0.95rem;
+    }
+
+
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .lesson-card {
+        padding: 24px;
+    }
+
+
+    .lesson-card h3 {
+        font-size: 1.2rem;
+    }
+
+
+    .practice-box {
+        padding: 24px 18px;
+    }
+
+
+    .footer-inner {
+        flex-direction: column;
+
+        gap: 20px;
+    }
+
+}

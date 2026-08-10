@@ -1,0 +1,58 @@
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.site-footer {
+    background: var(--text);
+
+    color: var(--text-white);
+
+    padding: 50px 20px;
+}
+
+
+.footer-inner {
+    width: min(
+        100%,
+        var(--max-width)
+    );
+
+    margin: 0 auto;
+
+    display: flex;
+
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 40px;
+}
+
+
+.footer-inner strong {
+    font-size: 1.1rem;
+}
+
+
+.footer-inner p {
+    margin-top: 6px;
+
+    color: #B8C4C6;
+
+    font-size: 0.9rem;
+}
+
+
+.footer-inner a {
+    color: var(--brand);
+
+    font-weight: 700;
+
+    transition:
+        color 0.2s ease;
+}
+
+
+.footer-inner a:hover {
+    color: white;
+}
